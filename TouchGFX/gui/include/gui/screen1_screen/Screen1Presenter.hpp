@@ -27,13 +27,9 @@ public:
 
     virtual ~Screen1Presenter() {};
 
-    // Méthodes pour obtenir les données des capteurs
-    uint16_t getAirQualityValue();
-    uint16_t getAlcoholValue();
-    bool getFlameStatus();
+    // Called by Model when sensor values change
+      virtual void updateSensors(uint16_t mq135, uint16_t mq3, uint8_t flame) override;
 
-    // Implémentation de ModelListener
-    virtual void sensorDataUpdated();
 
 private:
     Screen1Presenter();

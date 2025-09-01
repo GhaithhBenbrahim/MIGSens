@@ -12,16 +12,11 @@ public:
     virtual void setupScreen();
     virtual void tearDownScreen();
 
-    // Méthode pour mettre à jour les données des capteurs
-    void updateSensorData();
-
-    // Méthode pour aller à Screen2
-    void gotoScreen2();
+    // New function to update sensor readings
+    void updateSensors(uint16_t mq135value, uint16_t mq3value, uint8_t flamevalue);
 
 protected:
-    // Variables pour stocker les valeurs précédentes
-    uint16_t lastAirQuality;
-    uint16_t lastAlcohol;
+
 };
 
 #endif // SCREEN1VIEW_HPP

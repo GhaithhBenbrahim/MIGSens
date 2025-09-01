@@ -18,7 +18,7 @@
           },
           {
             "Type": "TextArea",
-            "Name": "textArea4_1",
+            "Name": "mq135",
             "X": 28,
             "Y": 161,
             "Width": 66,
@@ -127,7 +127,7 @@
           },
           {
             "Type": "TextArea",
-            "Name": "textArea5_1",
+            "Name": "mq3",
             "X": 354,
             "Y": 161,
             "Width": 72,
@@ -148,7 +148,7 @@
           },
           {
             "Type": "Box",
-            "Name": "box2",
+            "Name": "flame",
             "X": 137,
             "Y": 213,
             "Width": 194,

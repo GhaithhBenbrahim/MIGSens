@@ -15,8 +15,8 @@ public:
         model = m;
     }
 
-    // Méthode appelée quand les données des capteurs sont mises à jour
-    virtual void sensorDataUpdated() {}
+    virtual void updateSensors(uint16_t mq135, uint16_t mq3, uint8_t flame) {}
+
 
 protected:
     Model* model;
